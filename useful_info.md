@@ -23,5 +23,9 @@ https://app.slack.com/client/T04DP02CBDX/C04DCR5EU68
 https://statushero.com/blog/project-management-with-github/
 
 ***
+### Team Collaboration
+https://about.gitlab.com/topics/version-control/software-team-collaboration/
+
+***
 
 
