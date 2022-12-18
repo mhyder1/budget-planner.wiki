@@ -15,3 +15,8 @@ https://dev.to/smetankajakub/how-to-integrate-husky-eslint-prettier-to-project-i
 https://dev.to/ivadyhabimana/setup-eslint-prettier-and-husky-in-a-node-project-a-step-by-step-guide-946
 
 ***
+### Slack
+https://app.slack.com/client/T04DP02CBDX/C04DCR5EU68
+
+***
+
