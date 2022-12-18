@@ -39,4 +39,21 @@ https://moneysmart.gov.au/budgeting/budget-planner
 https://docs.google.com/spreadsheets/d/1igusrlp3LQpVaabVLe9QkJYnwn2xVHB7iOOVo5CkeG8/edit#gid=0
 
 ***
+### Repo Management
+
+- https://monorepo.tools/
+
+- monorepo technologies:
+Nx
+
+- trunk based development
+
+- full stack app in mono repo:
+https://blog.nrwl.io/building-full-stack-react-applications-in-a-monorepo-7dfa1714b988
+
+- yarn workspaces
+
+- npm workspaces:
+https://docs.npmjs.com/cli/v8/using-npm/workspaces
+
 
