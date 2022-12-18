@@ -19,4 +19,9 @@ https://dev.to/ivadyhabimana/setup-eslint-prettier-and-husky-in-a-node-project-a
 https://app.slack.com/client/T04DP02CBDX/C04DCR5EU68
 
 ***
+### Project Management in Github
+https://statushero.com/blog/project-management-with-github/
+
+***
+
 
