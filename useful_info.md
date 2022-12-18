@@ -6,11 +6,12 @@
 
 ***
 ### ESLint, Prettier and Husky
-[https://www.youtube.com/watch?v=ZXW6Jn6or1w](https://www.youtube.com/watch?v=ZXW6Jn6or1w)
-[https://gist.github.com/santoshshinde2012/e1433327e5f7a58f98fe3e6651c4d5de](https://gist.github.com/santoshshinde2012/e1433327e5f7a58f98fe3e6651c4d5de)
+https://www.youtube.com/watch?v=ZXW6Jn6or1w
 
 https://gist.github.com/santoshshinde2012/e1433327e5f7a58f98fe3e6651c4d5de
 
 https://dev.to/smetankajakub/how-to-integrate-husky-eslint-prettier-to-project-in-less-than-15-minutes-5gh
 
 https://dev.to/ivadyhabimana/setup-eslint-prettier-and-husky-in-a-node-project-a-step-by-step-guide-946
+
+***
