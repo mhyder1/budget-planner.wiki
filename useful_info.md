@@ -56,4 +56,15 @@ https://blog.nrwl.io/building-full-stack-react-applications-in-a-monorepo-7dfa17
 - npm workspaces:
 https://docs.npmjs.com/cli/v8/using-npm/workspaces
 
+***
+### App features
+* Editable field for budget name
+* List of general categories
+* Ability to add new items to categories
+* Editable field for income
+* Read only field for total
+* Pie chart showing category breakdown
+* Export to Excel and PDF
+* Login and register (oAuth?)
+
 
