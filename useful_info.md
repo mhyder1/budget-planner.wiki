@@ -27,5 +27,9 @@ https://statushero.com/blog/project-management-with-github/
 https://about.gitlab.com/topics/version-control/software-team-collaboration/
 
 ***
+### Design Guide
+https://s3.amazonaws.com/kajabi-storefronts-production/sites/2147536565/themes/2149113639/downloads/ZVpscmtnRviEFaYBMEmI_software_design_guide.pdf
+
+***
 
 
