@@ -39,6 +39,10 @@ https://moneysmart.gov.au/budgeting/budget-planner
 https://docs.google.com/spreadsheets/d/1igusrlp3LQpVaabVLe9QkJYnwn2xVHB7iOOVo5CkeG8/edit#gid=0
 
 ***
+### Auth
+https://fusionauth.io/download
+
+***
 ### Repo Management
 
 - https://monorepo.tools/
