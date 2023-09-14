@@ -61,6 +61,10 @@ https://blog.nrwl.io/building-full-stack-react-applications-in-a-monorepo-7dfa17
 https://docs.npmjs.com/cli/v8/using-npm/workspaces
 
 ***
+### Possible Tools
+Auth: Clerk.dev
+Search: Algolia
+***
 ### App features
 * Editable field for budget name
 * List of general categories
